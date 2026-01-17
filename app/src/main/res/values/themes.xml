@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyCoffeeShopApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your theme here. -->
+    </style>
+
+    <style name="Theme.MyCoffeeShopApp" parent="Base.Theme.MyCoffeeShopApp" />
+
+    <!-- Splash theme used only for the launcher activity. -->
+    <style name="Theme.MyCoffeeShopApp.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/coffee_brown</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/coffee_cream</item>
+        <item name="postSplashScreenTheme">@style/Theme.MyCoffeeShopApp</item>
+    </style>
+</resources>
